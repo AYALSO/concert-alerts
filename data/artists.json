@@ -2056,7 +2056,8 @@
     "is_artist": true,
     "sources": [
       "eventim",
-      "kupat"
+      "kupat",
+      "grayclub"
     ]
   },
   "בנצי הפיל": {
@@ -4096,16 +4097,6 @@
       "grayclub"
     ]
   },
-  "לייב אייד live aid": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "לייב אייד Live Aid",
-    "first_seen": "2026-11-24T09:01:01.895336+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub"
-    ]
-  },
   "לייזה ודניאלה עושות פאנל": {
     "cat_v": 4,
     "category": "lecture",
@@ -4382,16 +4373,6 @@
     "display": "מופע הארנבות של דר קספר",
     "first_seen": "2026-06-20T20:16:07.319716+00:00",
     "is_artist": true,
-    "sources": [
-      "barby"
-    ]
-  },
-  "מופע המחווה ל": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "מופע המחווה ל",
-    "first_seen": "2026-08-05T09:01:15.743478+00:00",
-    "is_artist": false,
     "sources": [
       "barby"
     ]
