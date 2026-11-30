@@ -80,6 +80,16 @@
       "ticketmaster"
     ]
   },
+  "blue flame": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "Blue Flame",
+    "first_seen": "2026-11-30T07:00:58.776077+00:00",
+    "is_artist": false,
+    "sources": [
+      "eventim"
+    ]
+  },
   "boy george": {
     "cat_v": 4,
     "category": "music",
@@ -224,6 +234,16 @@
       "eventim"
     ]
   },
+  "ethiopian jazz": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "Ethiopian Jazz",
+    "first_seen": "2026-11-30T07:00:58.775341+00:00",
+    "is_artist": false,
+    "sources": [
+      "eventim"
+    ]
+  },
   "ethiopian jazz אבטה בריהון אולג בוגוד": {
     "cat_v": 4,
     "category": "music",
@@ -325,11 +345,11 @@
       "ticketmaster"
     ]
   },
-  "harmony המרכז למוזיקה ירושלים אנסמבל מגניפיקט נוער מוסיקלי בישראל": {
+  "harmony": {
     "cat_v": 4,
     "category": "music",
-    "display": "Harmony המרכז למוזיקה ירושלים, אנסמבל מגניפיקט, נוער מוסיקלי בישראל",
-    "first_seen": "2026-10-29T11:01:07.132081+00:00",
+    "display": "Harmony",
+    "first_seen": "2026-11-30T07:00:58.775577+00:00",
     "is_artist": false,
     "sources": [
       "eventim"
@@ -2790,6 +2810,16 @@
       "eventim"
     ]
   },
+  "החורף״ של ויואלדי": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "החורף״ של ויואלדי",
+    "first_seen": "2026-11-30T07:00:58.775414+00:00",
+    "is_artist": true,
+    "sources": [
+      "eventim"
+    ]
+  },
   "החצר האחורית": {
     "cat_v": 4,
     "category": "music",
@@ -3705,6 +3735,13 @@
       "eventim"
     ]
   },
+  "יחזקאל רז": {
+    "display": "יחזקאל רז",
+    "first_seen": "2026-11-30T07:00:58.775654+00:00",
+    "sources": [
+      "eventim"
+    ]
+  },
   "ילד": {
     "cat_v": 4,
     "category": "music",
@@ -4608,6 +4645,16 @@
     "display": "מלך האריות",
     "first_seen": "2026-09-26T06:00:33.941725+00:00",
     "is_artist": true,
+    "sources": [
+      "eventim"
+    ]
+  },
+  "מלך האריות ואלאדין לכל המשפחה": {
+    "cat_v": 4,
+    "category": "theater",
+    "display": "מלך האריות ואלאדין לכל המשפחה",
+    "first_seen": "2026-11-30T07:00:58.775735+00:00",
+    "is_artist": false,
     "sources": [
       "eventim"
     ]
