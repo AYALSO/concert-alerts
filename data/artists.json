@@ -335,11 +335,11 @@
       "ticketmaster"
     ]
   },
-  "harmony": {
+  "harmony מוזיקאי המחר": {
     "cat_v": 4,
     "category": "music",
-    "display": "Harmony",
-    "first_seen": "2026-11-30T07:00:58.775577+00:00",
+    "display": "Harmony מוזיקאי המחר",
+    "first_seen": "2026-11-30T15:00:58.621307+00:00",
     "is_artist": false,
     "sources": [
       "eventim"
@@ -505,6 +505,16 @@
     "is_artist": true,
     "sources": [
       "comy"
+    ]
+  },
+  "orchestra one": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "Orchestra One",
+    "first_seen": "2026-11-30T15:00:58.622843+00:00",
+    "is_artist": true,
+    "sources": [
+      "eventim"
     ]
   },
   "orchetra oneblue flame": {
@@ -2800,6 +2810,16 @@
       "eventim"
     ]
   },
+  "החורף של ויואלדי מיתרים ופסנתר": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "החורף\" של ויואלדי מיתרים ופסנתר",
+    "first_seen": "2026-11-30T15:00:58.621992+00:00",
+    "is_artist": true,
+    "sources": [
+      "eventim"
+    ]
+  },
   "החורף״ של ויואלדי": {
     "cat_v": 4,
     "category": "music",
@@ -3972,16 +3992,6 @@
       "eventim"
     ]
   },
-  "להבה כחולה": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "להבה כחולה",
-    "first_seen": "2026-11-30T08:00:49.735761+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
-    ]
-  },
   "להציל את רוית": {
     "cat_v": 4,
     "category": "standup",
@@ -4652,11 +4662,11 @@
       "eventim"
     ]
   },
-  "מלך האריות ואלאדין לכל המשפחה": {
+  "מלך האריות לכל המשפחה קלאסיקות דיסני אהובות בעיבודים סוחפים": {
     "cat_v": 4,
     "category": "theater",
-    "display": "מלך האריות ואלאדין לכל המשפחה",
-    "first_seen": "2026-11-30T07:00:58.775735+00:00",
+    "display": "מלך האריות לכל המשפחה קלאסיקות דיסני אהובות בעיבודים סוחפים",
+    "first_seen": "2026-11-30T15:00:58.621588+00:00",
     "is_artist": false,
     "sources": [
       "eventim"
@@ -5374,11 +5384,11 @@
       "eventim"
     ]
   },
-  "סטאבט מאטר": {
+  "סטָאבַּט מָאטֶר יצירת המופת של פֶּרְגוֹלֶזִי בביצוע צעיר ורענן של אנסמבל": {
     "cat_v": 4,
     "category": "music",
-    "display": "סטאבט, מאטר",
-    "first_seen": "2026-09-25T14:01:42.771674+00:00",
+    "display": "סטָאבַּט מָאטֶר יצירת המופת של פֶּרְגוֹלֶזִי בביצוע צעיר ורענן של אנסמבל",
+    "first_seen": "2026-11-30T15:00:58.622744+00:00",
     "is_artist": false,
     "sources": [
       "eventim"
