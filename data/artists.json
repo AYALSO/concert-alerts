@@ -5014,6 +5014,16 @@
       "comy"
     ]
   },
+  "נועם אונגר": {
+    "cat_v": 4,
+    "category": "standup",
+    "display": "נועם אונגר",
+    "first_seen": "2026-12-01T10:01:27.921193+00:00",
+    "is_artist": true,
+    "sources": [
+      "comy"
+    ]
+  },
   "נועם בנאי שר מאיר בנאי": {
     "cat_v": 4,
     "category": "music",
@@ -7151,6 +7161,16 @@
     "is_artist": true,
     "sources": [
       "eventim"
+    ]
+  },
+  "ששון איפרם שאולוב": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "ששון איפרם שאולוב",
+    "first_seen": "2026-12-01T10:00:57.361784+00:00",
+    "is_artist": true,
+    "sources": [
+      "barby"
     ]
   },
   "ששון שאולוב": {
