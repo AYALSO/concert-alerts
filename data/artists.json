@@ -3900,36 +3900,6 @@
       "ticketmaster"
     ]
   },
-  "כיתת אמן ארהלה קמינסקי": {
-    "cat_v": 4,
-    "category": "lecture",
-    "display": "כיתת אמן ארהלה קמינסקי",
-    "first_seen": "2026-11-12T11:01:27.740616+00:00",
-    "is_artist": true,
-    "sources": [
-      "ticketmaster"
-    ]
-  },
-  "כיתת אמן יונתן אבישי": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "יונתן אבישי",
-    "first_seen": "2026-11-13T09:01:02.892018+00:00",
-    "is_artist": true,
-    "sources": [
-      "ticketmaster"
-    ]
-  },
-  "כיתת אמן מאיה דוניץ": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "מאיה דוניץ",
-    "first_seen": "2026-11-13T11:01:03.255480+00:00",
-    "is_artist": true,
-    "sources": [
-      "ticketmaster"
-    ]
-  },
   "כנסיית השכל": {
     "cat_v": 4,
     "category": "music",
@@ -4754,6 +4724,16 @@
     "is_artist": false,
     "sources": [
       "barby"
+    ]
+  },
+  "מפגש אמן": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "מפגש אמן",
+    "first_seen": "2026-12-01T13:02:41.572768+00:00",
+    "is_artist": true,
+    "sources": [
+      "ticketmaster"
     ]
   },
   "מפל של אור": {
