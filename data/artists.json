@@ -698,6 +698,16 @@
       "ticketmaster"
     ]
   },
+  "thriller night": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "Thriller Night",
+    "first_seen": "2026-12-01T05:01:06.715261+00:00",
+    "is_artist": false,
+    "sources": [
+      "grayclub"
+    ]
+  },
   "tiny fingers": {
     "cat_v": 4,
     "category": "music",
@@ -1525,7 +1535,8 @@
     "first_seen": "2026-07-22T09:01:09.707300+00:00",
     "is_artist": true,
     "sources": [
-      "eventim"
+      "eventim",
+      "grayclub"
     ]
   },
   "אליקיר": {
