@@ -3890,6 +3890,16 @@
       "comy"
     ]
   },
+  "כיתת אמן": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "כיתת אמן",
+    "first_seen": "2026-12-01T12:02:28.668118+00:00",
+    "is_artist": true,
+    "sources": [
+      "ticketmaster"
+    ]
+  },
   "כיתת אמן ארהלה קמינסקי": {
     "cat_v": 4,
     "category": "lecture",
@@ -7071,6 +7081,16 @@
     "sources": [
       "eventim",
       "grayclub"
+    ]
+  },
+  "שמואל": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "שמואל",
+    "first_seen": "2026-12-01T12:01:00.324539+00:00",
+    "is_artist": true,
+    "sources": [
+      "eventim"
     ]
   },
   "שמוליק בודגוב": {
