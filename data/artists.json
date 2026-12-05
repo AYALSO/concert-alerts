@@ -100,17 +100,6 @@
       "kupat"
     ]
   },
-  "buena vista social club": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "Buena Vista Social Club",
-    "first_seen": "2026-06-20T20:16:08.891208+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim",
-      "grayclub"
-    ]
-  },
   "celtic throne": {
     "cat_v": 4,
     "category": "theater",
@@ -712,16 +701,6 @@
       "ticketmaster"
     ]
   },
-  "thriller night": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "Thriller Night",
-    "first_seen": "2026-12-01T05:01:06.715261+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub"
-    ]
-  },
   "tiny fingers": {
     "cat_v": 4,
     "category": "music",
@@ -1099,7 +1078,8 @@
     "sources": [
       "barby",
       "eventim",
-      "ticketmaster"
+      "ticketmaster",
+      "grayclub"
     ]
   },
   "אודי כגן": {
@@ -7061,6 +7041,13 @@
     "is_artist": true,
     "sources": [
       "comy"
+    ]
+  },
+  "שלמה בר והברירה הטבעית": {
+    "display": "שלמה בר והברירה הטבעית",
+    "first_seen": "2026-12-05T05:00:38.596244+00:00",
+    "sources": [
+      "grayclub"
     ]
   },
   "שלמה יידוב": {
