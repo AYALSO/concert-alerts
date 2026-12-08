@@ -4716,6 +4716,14 @@
       "grayclub"
     ]
   },
+  "מסיבת חתונה": {
+    "display": "מסיבת חתונה",
+    "first_seen": "2026-12-08T10:01:10.412276+00:00",
+    "is_artist": false,
+    "sources": [
+      "barby"
+    ]
+  },
   "מסיבת כיתה": {
     "cat_v": 4,
     "category": "standup",
