@@ -4426,14 +4426,6 @@
       "barby"
     ]
   },
-  "מופע המחווה הישראלי ללהקת my chemical romance": {
-    "display": "מופע המחווה הישראלי ללהקת My Chemical Romance",
-    "first_seen": "2026-12-04T05:00:45.096354+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub"
-    ]
-  },
   "מופע המחווה לסגול כהה": {
     "cat_v": 4,
     "category": "music",
@@ -7134,7 +7126,8 @@
     "first_seen": "2026-07-22T09:01:09.709911+00:00",
     "is_artist": true,
     "sources": [
-      "eventim"
+      "eventim",
+      "grayclub"
     ]
   },
   "שפי אורן בך": {
