@@ -5449,6 +5449,16 @@
       "ticketmaster"
     ]
   },
+  "סילבסטר בסלון": {
+    "cat_v": 4,
+    "category": "standup",
+    "display": "סילבסטר בסלון",
+    "first_seen": "2026-12-09T09:01:56.191297+00:00",
+    "is_artist": true,
+    "sources": [
+      "comedybar"
+    ]
+  },
   "סינדרלה": {
     "cat_v": 4,
     "category": "theater",
