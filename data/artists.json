@@ -3470,6 +3470,16 @@
       "eventim"
     ]
   },
+  "טוק טוק": {
+    "cat_v": 4,
+    "category": "standup",
+    "display": "טוק טוק",
+    "first_seen": "2026-12-10T16:01:20.332284+00:00",
+    "is_artist": true,
+    "sources": [
+      "comy"
+    ]
+  },
   "טיפקס": {
     "cat_v": 4,
     "category": "music",
