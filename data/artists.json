@@ -334,16 +334,6 @@
       "ticketmaster"
     ]
   },
-  "harmony מוזיקאי המחר": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "Harmony מוזיקאי המחר",
-    "first_seen": "2026-11-30T15:00:58.621307+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
-    ]
-  },
   "i am a tribe": {
     "cat_v": 4,
     "category": "music",
@@ -4672,16 +4662,6 @@
     "display": "מלך האריות",
     "first_seen": "2026-09-26T06:00:33.941725+00:00",
     "is_artist": true,
-    "sources": [
-      "eventim"
-    ]
-  },
-  "מלך האריות לכל המשפחה קלאסיקות דיסני אהובות בעיבודים סוחפים": {
-    "cat_v": 4,
-    "category": "theater",
-    "display": "מלך האריות לכל המשפחה קלאסיקות דיסני אהובות בעיבודים סוחפים",
-    "first_seen": "2026-11-30T15:00:58.621588+00:00",
-    "is_artist": false,
     "sources": [
       "eventim"
     ]
