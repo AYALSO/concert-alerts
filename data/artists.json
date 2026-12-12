@@ -203,6 +203,13 @@
       "grayclub"
     ]
   },
+  "enigma": {
+    "display": "Enigma",
+    "first_seen": "2026-12-12T19:00:46.129649+00:00",
+    "sources": [
+      "eventim"
+    ]
+  },
   "enrico macias": {
     "cat_v": 4,
     "category": "music",
