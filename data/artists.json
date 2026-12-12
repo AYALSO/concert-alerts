@@ -160,16 +160,6 @@
       "ticketmaster"
     ]
   },
-  "dirty pop": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "DIRTY POP",
-    "first_seen": "2026-12-08T05:01:11.359195+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub"
-    ]
-  },
   "disco train": {
     "cat_v": 4,
     "category": "music",
@@ -219,16 +209,6 @@
     "display": "ENRICO MACIAS",
     "first_seen": "2026-10-26T09:00:48.561762+00:00",
     "is_artist": true,
-    "sources": [
-      "eventim"
-    ]
-  },
-  "ethiopian jazz": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "Ethiopian Jazz",
-    "first_seen": "2026-11-30T07:00:58.775341+00:00",
-    "is_artist": false,
     "sources": [
       "eventim"
     ]
@@ -581,16 +561,6 @@
     "is_artist": true,
     "sources": [
       "grayclub"
-    ]
-  },
-  "solstars 2026": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "Solstars 2026",
-    "first_seen": "2026-10-04T09:09:03.878605+00:00",
-    "is_artist": false,
-    "sources": [
-      "ticketmaster"
     ]
   },
   "squirt": {
@@ -1853,6 +1823,13 @@
     "display": "אריאלה ברוך",
     "first_seen": "2026-08-09T10:01:11.544957+00:00",
     "is_artist": true,
+    "sources": [
+      "grayclub"
+    ]
+  },
+  "אריק ברמן": {
+    "display": "אריק ברמן",
+    "first_seen": "2026-12-12T05:00:46.550022+00:00",
     "sources": [
       "grayclub"
     ]
@@ -4454,16 +4431,6 @@
       "eventim"
     ]
   },
-  "מוצרט מוצרט מוצרט": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "מוצרט מוצרט מוצרט",
-    "first_seen": "2026-11-18T08:00:18.149355+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
-    ]
-  },
   "מור": {
     "cat_v": 4,
     "category": "music",
@@ -6021,7 +5988,8 @@
     "is_artist": true,
     "sources": [
       "kupat",
-      "ticketmaster"
+      "ticketmaster",
+      "grayclub"
     ]
   },
   "פלורנטין": {
