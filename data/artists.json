@@ -171,16 +171,6 @@
       "eventim"
     ]
   },
-  "dj מש וחן צימבליסטה": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "DJ מש וחן צימבליסטה",
-    "first_seen": "2026-10-19T13:01:03.617047+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
-    ]
-  },
   "drive in": {
     "cat_v": 4,
     "category": "music",
@@ -1769,6 +1759,13 @@
     "is_artist": true,
     "sources": [
       "barby"
+    ]
+  },
+  "אקסיס": {
+    "display": "אקסיס",
+    "first_seen": "2026-12-13T05:00:46.815760+00:00",
+    "sources": [
+      "grayclub"
     ]
   },
   "אקספו מכביה סיטי": {
@@ -5370,16 +5367,6 @@
       "eventim"
     ]
   },
-  "סטָאבַּט מָאטֶר יצירת המופת של פֶּרְגוֹלֶזִי בביצוע צעיר ורענן של אנסמבל": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "סטָאבַּט מָאטֶר יצירת המופת של פֶּרְגוֹלֶזִי בביצוע צעיר ורענן של אנסמבל",
-    "first_seen": "2026-11-30T15:00:58.622744+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
-    ]
-  },
   "סטלוס ואורן חן": {
     "cat_v": 4,
     "category": "music",
@@ -6148,16 +6135,6 @@
       "comy"
     ]
   },
-  "צלילי אופרה": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "צלילי אופרה",
-    "first_seen": "2026-10-19T14:01:05.872079+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
-    ]
-  },
   "צלילי הקסם של הגליל": {
     "cat_v": 4,
     "category": "music",
@@ -6286,16 +6263,6 @@
     "is_artist": true,
     "sources": [
       "comy"
-    ]
-  },
-  "קלאסי אוריינטלי": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "קלאסי אוריינטלי",
-    "first_seen": "2026-10-29T12:00:59.818668+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
     ]
   },
   "קרולינה": {
