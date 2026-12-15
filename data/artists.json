@@ -1069,6 +1069,14 @@
       "eventim"
     ]
   },
+  "אוהב להיות בבית": {
+    "display": "אוהב להיות בבית",
+    "first_seen": "2026-12-15T11:04:39.807988+00:00",
+    "is_artist": false,
+    "sources": [
+      "ticketmaster"
+    ]
+  },
   "אוהד מימרן": {
     "cat_v": 4,
     "category": "standup",
