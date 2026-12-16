@@ -4517,6 +4517,16 @@
       "kupat"
     ]
   },
+  "מזמורים של אור": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "מזמורים של אור",
+    "first_seen": "2026-12-16T05:01:07.996369+00:00",
+    "is_artist": false,
+    "sources": [
+      "eventim"
+    ]
+  },
   "מייל שירות הלקוחות": {
     "cat_v": 4,
     "category": "music",
@@ -6761,6 +6771,13 @@
     "is_artist": true,
     "sources": [
       "eventim"
+    ]
+  },
+  "שחר הלל": {
+    "display": "שחר הלל",
+    "first_seen": "2026-12-16T05:01:09.639470+00:00",
+    "sources": [
+      "grayclub"
     ]
   },
   "שחר חסון": {
