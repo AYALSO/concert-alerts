@@ -4739,6 +4739,13 @@
       "barby"
     ]
   },
+  "מעיין בשן ואוהד חמו": {
+    "display": "מעיין בשן ואוהד חמו",
+    "first_seen": "2026-12-17T05:01:13.141346+00:00",
+    "sources": [
+      "grayclub"
+    ]
+  },
   "מפגש אמן": {
     "cat_v": 4,
     "category": "music",
@@ -5296,16 +5303,6 @@
     "sources": [
       "eventim",
       "grayclub"
-    ]
-  },
-  "נפגשים על הדשא": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "נפגשים על הדשא",
-    "first_seen": "2026-06-20T20:20:14.519687+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
     ]
   },
   "נרקיס רעם": {
