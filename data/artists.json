@@ -2343,6 +2343,13 @@
       "grayclub"
     ]
   },
+  "גליקריה": {
+    "display": "גליקריה",
+    "first_seen": "2026-12-17T17:01:31.018454+00:00",
+    "sources": [
+      "grayclub"
+    ]
+  },
   "גע גע בקרקס המשוגע": {
     "cat_v": 4,
     "category": "theater",
@@ -2369,6 +2376,13 @@
     "is_artist": false,
     "sources": [
       "eventim"
+    ]
+  },
+  "ג׳ימבו ג׳יי": {
+    "display": "ג׳ימבו ג׳יי",
+    "first_seen": "2026-12-17T17:01:26.903200+00:00",
+    "sources": [
+      "barby"
     ]
   },
   "ג׳קו אייזנברג": {
@@ -6593,6 +6607,16 @@
     "sources": [
       "eventim",
       "kupat",
+      "barby"
+    ]
+  },
+  "ריטה lets dance": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "ריטה",
+    "first_seen": "2026-12-17T17:01:26.902414+00:00",
+    "is_artist": true,
+    "sources": [
       "barby"
     ]
   },
