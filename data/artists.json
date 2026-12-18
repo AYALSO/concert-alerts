@@ -6763,6 +6763,16 @@
       "comy"
     ]
   },
+  "שוקי דוד": {
+    "cat_v": 4,
+    "category": "standup",
+    "display": "שוקי דוד",
+    "first_seen": "2026-12-18T22:01:49.894298+00:00",
+    "is_artist": true,
+    "sources": [
+      "comedybar"
+    ]
+  },
   "שחר בנימיני": {
     "cat_v": 4,
     "category": "theater",
