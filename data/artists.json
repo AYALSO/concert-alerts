@@ -3431,7 +3431,8 @@
     "first_seen": "2026-09-23T11:09:43.056387+00:00",
     "is_artist": true,
     "sources": [
-      "ticketmaster"
+      "ticketmaster",
+      "grayclub"
     ]
   },
   "חתול בשק": {
@@ -4742,6 +4743,7 @@
   "מעיין בשן ואוהד חמו": {
     "display": "מעיין בשן ואוהד חמו",
     "first_seen": "2026-12-17T05:01:13.141346+00:00",
+    "is_artist": false,
     "sources": [
       "grayclub"
     ]
@@ -6485,7 +6487,8 @@
     "first_seen": "2026-06-20T20:16:58.804610+00:00",
     "is_artist": true,
     "sources": [
-      "kupat"
+      "kupat",
+      "grayclub"
     ]
   },
   "רוני דלומי": {
