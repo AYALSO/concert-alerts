@@ -4899,6 +4899,16 @@
       "comy"
     ]
   },
+  "מתנאל לייני המופע": {
+    "cat_v": 4,
+    "category": "standup",
+    "display": "מתנאל לייני המופע",
+    "first_seen": "2026-12-20T08:01:47.060654+00:00",
+    "is_artist": true,
+    "sources": [
+      "comy"
+    ]
+  },
   "נגה ארז": {
     "cat_v": 4,
     "category": "music",
