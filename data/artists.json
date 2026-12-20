@@ -658,6 +658,16 @@
       "ticketmaster"
     ]
   },
+  "thriller night": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "Thriller Night",
+    "first_seen": "2026-12-20T05:01:14.147353+00:00",
+    "is_artist": false,
+    "sources": [
+      "grayclub"
+    ]
+  },
   "tiny fingers": {
     "cat_v": 4,
     "category": "music",
@@ -757,16 +767,6 @@
     "is_artist": false,
     "sources": [
       "kupat"
-    ]
-  },
-  "we are": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "We Are",
-    "first_seen": "2026-07-21T13:01:11.196342+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
     ]
   },
   "weare": {
@@ -6452,7 +6452,8 @@
     "first_seen": "2026-06-20T20:16:08.108417+00:00",
     "is_artist": true,
     "sources": [
-      "eventim"
+      "eventim",
+      "grayclub"
     ]
   },
   "רודי סעדה": {
