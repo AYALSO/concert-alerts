@@ -70,6 +70,13 @@
       "barby"
     ]
   },
+  "ben zur": {
+    "display": "Ben Zur",
+    "first_seen": "2026-12-20T19:04:14.120126+00:00",
+    "sources": [
+      "ticketmaster"
+    ]
+  },
   "berry sakharof": {
     "cat_v": 4,
     "category": "music",
@@ -6900,6 +6907,7 @@
   "שינו האדמו״ר ומויסס מענישים": {
     "display": "שינו! האדמו״ר ומויסס מענישים",
     "first_seen": "2026-12-20T13:01:10.370022+00:00",
+    "is_artist": false,
     "sources": [
       "eventim"
     ]
