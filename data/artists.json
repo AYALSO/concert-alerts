@@ -328,6 +328,16 @@
       "ticketmaster"
     ]
   },
+  "im a guitar and piano": {
+    "cat_v": 4,
+    "category": "music",
+    "display": "I'm a guitar and piano",
+    "first_seen": "2026-12-22T11:02:00.311992+00:00",
+    "is_artist": false,
+    "sources": [
+      "ticketmaster"
+    ]
+  },
   "impulso": {
     "cat_v": 4,
     "category": "theater",
@@ -1597,16 +1607,6 @@
     "is_artist": true,
     "sources": [
       "grayclub"
-    ]
-  },
-  "אני גיטרה ופסנתר": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "אני גיטרה ופסנתר",
-    "first_seen": "2026-12-22T07:01:47.560140+00:00",
-    "is_artist": false,
-    "sources": [
-      "ticketmaster"
     ]
   },
   "אני פה בגלל אשתי": {
