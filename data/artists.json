@@ -4800,6 +4800,16 @@
       "barby"
     ]
   },
+  "מרינה אקילוב": {
+    "cat_v": 4,
+    "category": "standup",
+    "display": "מרינה אקילוב",
+    "first_seen": "2026-12-24T10:01:47.037022+00:00",
+    "is_artist": true,
+    "sources": [
+      "comedybar"
+    ]
+  },
   "מרסדס בנד": {
     "cat_v": 4,
     "category": "music",
