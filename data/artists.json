@@ -318,6 +318,14 @@
       "ticketmaster"
     ]
   },
+  "happy new jazz": {
+    "display": "Happy New Jazz",
+    "first_seen": "2026-12-25T05:01:06.249472+00:00",
+    "is_artist": false,
+    "sources": [
+      "grayclub"
+    ]
+  },
   "i am a tribe": {
     "cat_v": 4,
     "category": "music",
@@ -3837,6 +3845,13 @@
       "barby"
     ]
   },
+  "יעל אודם ואביטל דקל חן": {
+    "display": "יעל אודם ואביטל דקל חן",
+    "first_seen": "2026-12-25T05:01:06.249364+00:00",
+    "sources": [
+      "grayclub"
+    ]
+  },
   "יעל פוליאקוב": {
     "cat_v": 4,
     "category": "standup",
@@ -4487,14 +4502,6 @@
     "is_artist": true,
     "sources": [
       "comedybar"
-    ]
-  },
-  "מופע שנות ה־90": {
-    "display": "מופע שנות ה־90",
-    "first_seen": "2026-12-19T05:01:34.028432+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub"
     ]
   },
   "מוצרט vs בטהובן": {
