@@ -680,16 +680,6 @@
       "ticketmaster"
     ]
   },
-  "thriller night": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "Thriller Night",
-    "first_seen": "2026-12-20T05:01:14.147353+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub"
-    ]
-  },
   "tiny fingers": {
     "cat_v": 4,
     "category": "music",
@@ -2924,7 +2914,8 @@
     "first_seen": "2026-08-26T11:00:20.550679+00:00",
     "is_artist": true,
     "sources": [
-      "eventim"
+      "eventim",
+      "grayclub"
     ]
   },
   "היוצרים": {
@@ -4562,16 +4553,6 @@
       "kupat"
     ]
   },
-  "מזמורים של אור": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "מזמורים של אור",
-    "first_seen": "2026-12-16T05:01:07.996369+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
-    ]
-  },
   "מייל שירות הלקוחות": {
     "cat_v": 4,
     "category": "music",
@@ -5609,6 +5590,13 @@
       "eventim",
       "ticketmaster",
       "barby"
+    ]
+  },
+  "עדי אברהמי": {
+    "display": "עדי אברהמי",
+    "first_seen": "2026-12-26T05:01:27.492415+00:00",
+    "sources": [
+      "grayclub"
     ]
   },
   "עדי אשכנזי": {
