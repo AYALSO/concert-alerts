@@ -5530,17 +5530,6 @@
       "kupat"
     ]
   },
-  "סינטרה": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "סינטרה",
-    "first_seen": "2026-08-30T04:00:21.551836+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub",
-      "eventim"
-    ]
-  },
   "סינרגיה": {
     "cat_v": 4,
     "category": "music",
@@ -6777,16 +6766,6 @@
       "eventim"
     ]
   },
-  "שבוע טוב": {
-    "cat_v": 4,
-    "category": "standup",
-    "display": "שבוע טוב",
-    "first_seen": "2026-06-21T08:09:29.208713+00:00",
-    "is_artist": false,
-    "sources": [
-      "comy"
-    ]
-  },
   "שבקס": {
     "cat_v": 4,
     "category": "music",
@@ -7507,16 +7486,6 @@
     "sources": [
       "eventim",
       "barby"
-    ]
-  },
-  "תפילות ושירים לחג המולד": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "תפילות ושירים לחג המולד",
-    "first_seen": "2026-09-28T13:00:26.327203+00:00",
-    "is_artist": false,
-    "sources": [
-      "eventim"
     ]
   },
   "תקוה ואדיר": {
