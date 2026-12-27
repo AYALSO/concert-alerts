@@ -2001,6 +2001,13 @@
       "eventim"
     ]
   },
+  "בין מדריד להוואנה": {
+    "display": "בין מדריד להוואנה",
+    "first_seen": "2026-12-27T11:04:26.945890+00:00",
+    "sources": [
+      "ticketmaster"
+    ]
+  },
   "בלאקבירדס": {
     "cat_v": 4,
     "category": "music",
@@ -2642,6 +2649,13 @@
     "is_artist": true,
     "sources": [
       "grayclub"
+    ]
+  },
+  "דניאל זמיר": {
+    "display": "דניאל זמיר",
+    "first_seen": "2026-12-27T11:04:16.006602+00:00",
+    "sources": [
+      "ticketmaster"
     ]
   },
   "דניאל חן": {
