@@ -426,6 +426,13 @@
       "eventim"
     ]
   },
+  "lucille crew": {
+    "display": "Lucille Crew",
+    "first_seen": "2026-12-28T15:01:03.433894+00:00",
+    "sources": [
+      "barby"
+    ]
+  },
   "madonna tribute show": {
     "cat_v": 4,
     "category": "music",
@@ -1822,6 +1829,7 @@
   "אקסיס": {
     "display": "אקסיס",
     "first_seen": "2026-12-13T05:00:46.815760+00:00",
+    "is_artist": false,
     "sources": [
       "grayclub"
     ]
