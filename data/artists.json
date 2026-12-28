@@ -275,6 +275,14 @@
       "grayclub"
     ]
   },
+  "flame back מסיבת הסילבסטר הגדולה בגריי יהוד": {
+    "display": "FLAME BACK מסיבת הסילבסטר הגדולה בגריי יהוד",
+    "first_seen": "2026-12-28T05:01:11.430213+00:00",
+    "is_artist": false,
+    "sources": [
+      "grayclub"
+    ]
+  },
   "flame שמונים": {
     "cat_v": 4,
     "category": "music",
@@ -4764,6 +4772,14 @@
     "is_artist": true,
     "sources": [
       "comy",
+      "grayclub"
+    ]
+  },
+  "מסיבת הפתעה": {
+    "display": "מסיבת הפתעה",
+    "first_seen": "2026-12-28T05:01:11.430307+00:00",
+    "is_artist": false,
+    "sources": [
       "grayclub"
     ]
   },
