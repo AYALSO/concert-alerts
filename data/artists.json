@@ -6852,6 +6852,16 @@
       "eventim"
     ]
   },
+  "שבוע טוב": {
+    "cat_v": 4,
+    "category": "standup",
+    "display": "שבוע טוב",
+    "first_seen": "2026-12-30T12:01:48.464664+00:00",
+    "is_artist": true,
+    "sources": [
+      "comy"
+    ]
+  },
   "שבקס": {
     "cat_v": 4,
     "category": "music",
