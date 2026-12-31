@@ -2220,6 +2220,13 @@
       "eventim"
     ]
   },
+  "גאז חם": {
+    "display": "ג'אז חם",
+    "first_seen": "2026-12-31T10:01:07.963552+00:00",
+    "sources": [
+      "eventim"
+    ]
+  },
   "גבירתי הנאווה": {
     "cat_v": 4,
     "category": "theater",
@@ -6487,7 +6494,8 @@
     "first_seen": "2026-09-05T04:00:35.933153+00:00",
     "is_artist": true,
     "sources": [
-      "grayclub"
+      "grayclub",
+      "eventim"
     ]
   },
   "ראובן המלאך": {
