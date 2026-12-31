@@ -3182,6 +3182,13 @@
       "eventim"
     ]
   },
+  "הראל מויאל": {
+    "display": "הראל מויאל",
+    "first_seen": "2026-12-31T13:01:06.408857+00:00",
+    "sources": [
+      "eventim"
+    ]
+  },
   "הראל סקעת": {
     "cat_v": 4,
     "category": "music",
@@ -5034,7 +5041,8 @@
     "first_seen": "2026-06-21T08:09:29.208713+00:00",
     "is_artist": true,
     "sources": [
-      "comy"
+      "comy",
+      "eventim"
     ]
   },
   "נדב אבוקסיס": {
