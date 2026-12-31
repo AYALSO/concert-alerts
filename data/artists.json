@@ -9,6 +9,14 @@
       "grayclub"
     ]
   },
+  "4pass חגיגה ישראלית": {
+    "display": "4PASS חגיגה ישראלית",
+    "first_seen": "2026-12-31T20:03:05.391829+00:00",
+    "is_artist": false,
+    "sources": [
+      "ticketmaster"
+    ]
+  },
   "4pass קלאסי ישראלי": {
     "cat_v": 4,
     "category": "music",
