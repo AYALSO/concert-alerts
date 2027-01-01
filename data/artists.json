@@ -17,16 +17,6 @@
       "ticketmaster"
     ]
   },
-  "4pass קלאסי ישראלי": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "4PASS קלאסי ישראלי",
-    "first_seen": "2026-11-03T09:11:53.323568+00:00",
-    "is_artist": false,
-    "sources": [
-      "ticketmaster"
-    ]
-  },
   "4pass רוקנרול": {
     "cat_v": 4,
     "category": "music",
@@ -280,14 +270,6 @@
     "is_artist": true,
     "sources": [
       "eventim",
-      "grayclub"
-    ]
-  },
-  "flame back מסיבת הסילבסטר הגדולה בגריי יהוד": {
-    "display": "FLAME BACK מסיבת הסילבסטר הגדולה בגריי יהוד",
-    "first_seen": "2026-12-28T05:01:11.430213+00:00",
-    "is_artist": false,
-    "sources": [
       "grayclub"
     ]
   },
