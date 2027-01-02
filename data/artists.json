@@ -835,6 +835,13 @@
       "ticketmaster"
     ]
   },
+  "yuz": {
+    "display": "YUZ",
+    "first_seen": "2027-01-02T05:00:31.612711+00:00",
+    "sources": [
+      "grayclub"
+    ]
+  },
   "zafio": {
     "cat_v": 4,
     "category": "music",
@@ -1622,16 +1629,6 @@
     "is_artist": true,
     "sources": [
       "grayclub"
-    ]
-  },
-  "אני גיטרה ופסנתר": {
-    "cat_v": 4,
-    "category": "music",
-    "display": "אני גיטרה ופסנתר",
-    "first_seen": "2026-12-22T12:02:00.852728+00:00",
-    "is_artist": false,
-    "sources": [
-      "ticketmaster"
     ]
   },
   "אני פה בגלל אשתי": {
@@ -4817,14 +4814,6 @@
       "grayclub"
     ]
   },
-  "מסיבת הפתעה": {
-    "display": "מסיבת הפתעה",
-    "first_seen": "2026-12-28T05:01:11.430307+00:00",
-    "is_artist": false,
-    "sources": [
-      "grayclub"
-    ]
-  },
   "מסיבת חתונה": {
     "display": "מסיבת חתונה",
     "first_seen": "2026-12-08T10:01:10.412276+00:00",
@@ -4883,6 +4872,13 @@
     "is_artist": true,
     "sources": [
       "barby"
+    ]
+  },
+  "מרוקנרול": {
+    "display": "מרוקנ'רול",
+    "first_seen": "2027-01-02T05:00:31.612629+00:00",
+    "sources": [
+      "grayclub"
     ]
   },
   "מרינה אקילוב": {
